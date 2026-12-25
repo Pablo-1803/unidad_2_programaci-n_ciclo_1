@@ -1,2 +1,3 @@
 # unidad_2_programaci-n_ciclo_1
-Repositorio de los trabajos elaborados en la unidad 2 de teoría de programación.
+PABLO JOSE RIOFRIO ASTUDILLO
+Repositorio personal de los trabajos elaborados en la unidad 2 en la asignatura de teoría de programación.
